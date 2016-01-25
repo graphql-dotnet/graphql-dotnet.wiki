@@ -20,7 +20,7 @@ I am from Denmark, and actually wanted do make an API that exposed some [LEGO](h
 #### A bit about the parts
 
 * **Part 1** will be about setting up a basic project and making the infrastructure for a GraphQl enabled api using GraphQl for .NET with a small Hello World example
-* **Part 2** will be abut setting up the GraphIQl IDE that makes it so much simpler to interact with the endpoint and test it out, like the official http://graphql-swapi.parseapp.com/. You can skip this part, but having the IDE up and running makes testing much easier.
+* **Part 2** will be about setting up the GraphIQl IDE that makes it so much simpler to interact with the endpoint and test it out, like the official http://graphql-swapi.parseapp.com/. You can skip this part, but having the IDE up and running makes testing much easier.
 * **Part 3** is about actually designing and building the Graph, registering it and making some queries.
 * **Part 4** is about hooking some IOC up and letting the container inject the dependencies into the Graph. I am going to use [AutoFac](http://autofac.org/)
 * **Part 5** is about setting up **Mutations** in the graph and executing them.
