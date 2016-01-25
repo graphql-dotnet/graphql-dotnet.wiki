@@ -4,6 +4,14 @@ This page is going to be fairly explicit guide to creating a Web Api 2 - Asp.Net
 It is a working progress, and the guide is more a less a modified transcript of my own experience setting a project there might be some misconceptions and things than be done in different ways.
 If you have comments and improvements feel free to comment or create an issue.
 
+It is a good idea to look at the official documentation https://facebook.github.io/graphql/ for some background, but it should be possible to go thru the guide with just some basic knowledge.
+
+A couple of good sites that helps you get up to speed quickly are
+
+https://learngraphql.com/
+
+https://blog.risingstack.com/graphql-overview-getting-started-with-graphql-and-nodejs/ 
+
 ### What is going to happen here
 The guide is split into several parts that each will correspond to specific **git tags**, which should make it a bit simpler to follow the progress of the guide.
 
