@@ -5,9 +5,9 @@ It is a working progress, and the guide is more a less a modified transcript of 
 If you have comments and improvements feel free to comment or create an issue.
 
 ### What is going to happen here
-The guide is split into several parts that each will correspond to specific git tag, which should make it a bit simpler to follow the progress of the guide.
+The guide is split into several parts that each will correspond to specific **git tags**, which should make it a bit simpler to follow the progress of the guide.
 
-I am from Denmark, and actually wanted do make an API that exposed some [LEGO](http://www.lego.com/) stuff, but since it is the unofficial standard to do StarWars related demo/samples i am going to the the same :-) And i love StarWars, excluding EP. 1,2,3...
+I am from Denmark, and actually wanted do make an API that exposed some [LEGO](http://www.lego.com/) stuff, but since it is the unofficial standard to do StarWars related demo/samples i am going to the the same :-) And since i do love StarWars, excluding EP. 1,2,3, LEGO will have to wait...
 
 #### A bit about the parts
 
