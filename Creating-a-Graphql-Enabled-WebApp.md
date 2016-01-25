@@ -6,7 +6,7 @@ If you have comments and improvements feel free to comment or create an issue.
 
 It is a good idea to look at the official documentation https://facebook.github.io/graphql/ for some background, but it should be possible to go thru the guide with just some basic knowledge.
 
-A couple of good sites that helps you get up to speed quickly are
+A couple of good sites that can help you get up to speed quickly are
 
 https://learngraphql.com/
 
